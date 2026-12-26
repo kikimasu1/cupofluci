@@ -3,6 +3,6 @@ title: Now
 description: What Luci is doing now.
 ---
 
-working on moving, picking up stuff, learning/doing [what should be learnt/done] step by step 
+finished setting up my new place, preparing for interviews, excited for what's about to come. picking up old habits(writing diaries, etc)
 
 <!--LAST_UPDATED-->
